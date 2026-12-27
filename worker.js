@@ -27,8 +27,8 @@ export default {
 	async fetch(request, env) {
 		const isBot = AI_BOTS.test(request.headers.get('user-agent'));
 		
-
-		if (isBot) {
+		const url = new URL(request.url);
+		if (isBot && url.pathname.startsWith('/api/')) {
 			return serveFallback(request, env, 'fallback-ai-bot', 'ai-bot');
 		}
 
