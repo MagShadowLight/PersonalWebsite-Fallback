@@ -1,4 +1,4 @@
-const AI_BOTS = /ClaudeBot|Claude-SearchBot|anthropic-ai|GPTBot|OAI-SearchBot|ChatGPT-User|PerplexityBot|Perplexity-User|CCBot|Bytespider|Amazonbot|meta-externalagent|cohere-ai|Diffbot/i;
+const AI_BOTS = /ClaudeBot|Claude-SearchBot|Claude-User|anthropic-ai|GPTBot|OAI-SearchBot|ChatGPT-User|PerplexityBot|Perplexity-User|CCBot|Bytespider|Amazonbot|meta-externalagent|cohere-ai|Diffbot/i;
 
 async function serveFallback(request, env, servedBy, reason){
 	const url = new URL(request.url);
