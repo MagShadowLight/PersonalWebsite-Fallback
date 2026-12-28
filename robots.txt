@@ -1,4 +1,5 @@
 User-agent: *
-Allow: /mcp
+Allow: /mcp/
 Allow: /fallback/
 Disallow: /
+Disallow: /api/
